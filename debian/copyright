@@ -1,0 +1,64 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: thunderbird-extq
+Source: https://github.com/q4os/thunderbird-extq
+
+Files: *
+Copyright: 2026 Jupiter4 foundation <q4os@q4os.org>
+License: GPL-3-with-Q4OS-terms
+
+Files: debian/qinstaller_templates/app2.desktop.template
+Copyright: The Debian maintainers of Thunderbird and the translators
+License: MPL-1.1 or MPL-2.0 or GPL-2 or LGPL-2.1
+Comment: Based on the menu entry of the Debian package thunderbird.
+
+Files: debian/qinstaller_templates/setup_pic02.png
+Copyright: Mozilla Foundation
+License: Third-party-logos
+ This picture shows the Thunderbird logo, a trademark of the Mozilla
+ Foundation. It is not covered by the GPL and is used only to show which
+ application the installer installs.
+
+License: GPL-3-with-Q4OS-terms
+ This program is free software: you can redistribute it and/or modify it
+ under the terms of version 3 of the GNU General Public License as published
+ by the Free Software Foundation.
+ .
+ Jupiter4 foundation is the proxy under section 14 of that license: later
+ versions apply only if it publicly accepts them.
+ .
+ This program is distributed in the hope that it will be useful, but WITHOUT
+ ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for
+ more details.
+ .
+ Additional terms under section 7 of the GNU GPL version 3:
+ 7(b): You must preserve the attribution "Q4OS by Jupiter4 foundation" in the
+ source and in the Appropriate Legal Notices displayed by the program. A
+ modified version shows it as "Based on Q4OS by Jupiter4 foundation".
+ 7(c): Modified versions must be marked as changed and must not be presented
+ as the original.
+ 7(e): No rights to the Q4OS name and logo are granted, beyond the
+ attribution required above.
+ .
+ On Debian systems, the full text of the GNU General Public License version 3
+ can be found in "/usr/share/common-licenses/GPL-3".
+
+License: MPL-1.1
+ The full text of the Mozilla Public License version 1.1 is at
+ https://www.mozilla.org/MPL/1.1/.
+
+License: MPL-2.0
+ This Source Code Form is subject to the terms of the Mozilla Public License,
+ v. 2.0. If a copy of the MPL was not distributed with this file, You can
+ obtain one at https://mozilla.org/MPL/2.0/.
+ .
+ On Debian systems, the full text can be found in
+ "/usr/share/common-licenses/MPL-2.0".
+
+License: GPL-2
+ On Debian systems, the full text of the GNU General Public License version 2
+ can be found in "/usr/share/common-licenses/GPL-2".
+
+License: LGPL-2.1
+ On Debian systems, the full text of the GNU Lesser General Public License
+ version 2.1 can be found in "/usr/share/common-licenses/LGPL-2.1".
